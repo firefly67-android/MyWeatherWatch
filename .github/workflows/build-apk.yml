@@ -1,4 +1,3 @@
-YAML
 
 name: Build My Weather Watch APK
 
@@ -40,3 +39,4 @@ jobs:
         with:
           name: MyWeatherWatch-APK
           path: MyWeatherWatch/app/build/outputs/apk/debug/app-debug.apk
+          
